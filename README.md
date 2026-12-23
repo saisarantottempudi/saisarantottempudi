@@ -51,6 +51,13 @@ End-to-end fintech platform: VaR (95%/99%), Sharpe, volatility, max drawdown on 
 
 ---
 
+### [Cashflow & Habit Tracker](https://github.com/saisarantottempudi/MICKEY/tree/main/cashflow) — Local-first INR/GBP Money App · [Live](https://saisarantottempudi.github.io/MICKEY/)
+![Tests](https://img.shields.io/badge/tests-605%20passing-4caf50?style=flat-square) ![Stack](https://img.shields.io/badge/PWA%20·%20IndexedDB%20·%20Supabase%20RLS%20·%20Vanilla%20JS-0F766E?style=flat-square)
+
+Installable multi-currency (INR/GBP) cashflow tracker for iPhone, Android, iPad and desktop: accounts, cards, pay-later plans, shared accounts, 90-day forecast with a "safe to spend" figure, goals, insights and a habit tracker with money habits that count themselves. Local-first (IndexedDB, works offline) with optional end-to-end sync to the owner's own Supabase project under forced row-level security. No build step, no analytics, no third-party runtime code; strict integer money maths, built subagent-driven with per-task review and 605 tests running on Node 20 in CI.
+
+---
+
 ### MCP Server Suite — Claude Integrations (Model Context Protocol)
 ![Stack](https://img.shields.io/badge/MCP%20·%20ChromaDB%20·%20BeautifulSoup%20·%20Python-8E44AD?style=flat-square)
 
